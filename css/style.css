@@ -1,0 +1,334 @@
+
+ body{
+    background-color: #f5f5f5;
+    
+ 
+ }
+
+.navbar{
+    --bs-navbar-color:rgb(255, 255, 255);
+}
+.navbar-nav{
+    --bs-nav-link-hover-color :white;
+}
+
+
+.nav-link.disabled{
+    color: white;
+
+}
+.bg-body-nav{
+    background-color: black;
+
+}
+.home{
+ position: relative;
+}
+.home::after{
+    content: "";
+     position: absolute;
+     width: 50px;
+     bottom: 0;
+    transform: translateX(-90%);
+     height: 3px;
+     background-color: rgb(255, 255, 255);
+
+}
+
+.link-hover::before {
+    content: "";
+    position: absolute;
+    width: 0px;
+    bottom: 9px;
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    transition: 0.4s ease;
+}
+.link-hover:hover::before{
+    width: 3%;
+    
+    
+}
+.sec1{
+    background-image: url(/imge/hero-bg.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.ph::after{
+    content: "";
+    font-size: 50px;
+   animation-name: typing;
+   animation-duration: 12s;
+   animation-iteration-count: infinite;
+}
+@keyframes typing{
+    0%{
+    content: "De|";
+    }
+    5%{
+        content: "Desi|";
+    }
+    10%{
+        content: "  Design|";
+    }
+
+    15%{
+        content: "  Designer|";
+    }
+
+    20%{
+        content: "De|";
+    }
+ 
+    25%{
+        content: "Deve|";
+    }
+ 
+    30%{
+        content: "Develo|";
+    }
+ 
+    35%{
+        content: "Developer|";
+    }
+ 
+    40%{
+        content: "Fr|";
+    }
+ 
+    45%{
+        content: "Free|";
+    }
+ 
+    50%{
+        content: "Freela|";
+    }
+ 
+    55%{
+        content: "Freelanc|";
+    }
+ 
+    60%{
+        content: "Freelancer|";
+    }
+ 
+    65%{
+        content: "Ph|";
+    }
+ 
+    70%{
+        content: "Phot|";
+    }
+ 
+    75%{
+        content: "Photog|";
+    }
+ 
+    80%{
+        content: "Photogra|";
+    }
+ 
+    85%{
+        content: "Photograph|";
+    }
+    90%{
+        content: "Photographer";
+    }
+  
+ 
+}
+
+
+.inner h2{
+    position: relative;
+}
+.inner h2::before{
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 4px;
+    background-color: rgb(0,120,255);
+    bottom:  0px;
+    left: 0;
+
+}
+
+.icon{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 10px #0078ff;
+    background-color: white;
+    transition: all 0.5s;
+}
+.carrd:hover .icon{
+    background-color: #0078ff;
+    border:  10px solid #CDE1F8;
+}.carrd:hover .icon i{
+    color: white;
+}
+
+
+
+.sec-num{
+    background-image:url(/imge/post-3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.bg-gradients{
+    background-color: #0077ff96;
+   
+}
+
+
+
+.icon-num{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 10px #cde1f8;
+    
+}
+.spn-aft{
+    position: relative;
+}
+.spn-aft::after{
+    content: "";
+    width: 200px;
+    height: 5px;
+    background-color: #0078ff;
+    position: absolute;
+    left: 50%; 
+    bottom: -25%;
+    transform: translateX(-50%);
+
+   
+    
+}
+.bg-icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 5px solid ;
+}
+.scl-img{
+    transition: all 1.2s ease-in-out ;
+}
+
+.card-hover:hover .scl-img{
+    transform: scale(1.5);
+}
+
+
+.sec-slied{
+    background-image:url(/imge/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+
+
+
+.carousel-caption {
+   position: relative;
+   left: 0%;
+   right: 15%;
+   bottom: 1.25rem;
+   padding-top: 1.25rem;
+   padding-bottom: 1.25rem;
+   color: var(--bs-carousel-caption-color);
+   text-align: center;
+}
+.carousel-indicators [data-bs-target] {
+    
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    position: relative;
+    top: 15px;
+
+}
+.p-affter{
+    position: relative;
+}
+.p-affter::after{
+    content: "";
+    width: 50px;
+    height: 5px;
+    background-color: #0078ff;
+    position: absolute;   
+    left: 50%; 
+    bottom: -25%;
+    transform: translateX(-50%);
+
+   
+    
+
+
+}
+.caption-Travel{
+    background-color: #0078ff;
+    width: 15%;
+    text-align: center;
+    position: relative;
+    z-index: 222;
+    bottom:10px;
+    left: 42%;
+}
+.hover-card h5:hover{
+    color: #0078ff;
+    transition:  0.8s ;
+}
+
+.text-form h3{
+    position: relative;
+}
+
+.text-form h3::after{
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: #0078ff;
+    position: absolute;   
+    left: 0; 
+    bottom: -25%;
+}
+.tex-message{
+    position: relative;
+}
+
+.tex-message::after{
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: #0078ff;
+    position: absolute;   
+    left: 0; 
+    bottom: -25%;
+}
+.navbar-nav .nav-link.active{
+    color: #0078ff;
+}
+.down{
+    background-color: white;
+    width: 150px;
+    position: absolute;
+    top: 80px;
+    left: 80%;
+     opacity: 0;
+}
+.dow:hover .down{
+    background-color: #0078ff;
+}
